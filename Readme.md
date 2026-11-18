@@ -3,6 +3,8 @@ Simple project for study makefiles
 
 Примеры для обучения использованию make-файлов
 
+В Linux выполните `make` для сборки и `make clean` для очистки в каталоге нужного примера.
+
 _example-1_
 ---------------
 
